@@ -1,0 +1,178 @@
+*{
+    box-sizing: border-box;
+}
+
+.contenedor-volver{
+    margin: 20px 0;
+}
+
+.btn-volver{
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    color: #cf5605;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 10px 15px;
+    border: 1px solid black;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-volver{
+    background-color: rgb(197, 77, 7);
+    color: white;
+}
+
+.flecha{
+    margin-right: 8px;
+    font-size: 15px;
+}
+
+.conteiner {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.detalle-del-libro{
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+encabezado-libro{
+  display: flex;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.libro img{
+  width: 200px;
+  border-radius: 9px;
+  box-shadow: 2px 4px 10 px rgba(0, 0, 0, 0.2);
+
+}
+
+info-libro h1 {
+  margin-top: 0;
+  color: rgb(0, 0, 0);
+}
+
+.autor{
+  color: rgb(0, 55, 158);
+  margin-bottom: 15px;
+}
+
+.sipnosis{
+  margin-top: 20px;
+  line-height: 1.6;
+  color: rgb(0, 0, 0); 
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+}
+
+.sipnosis h3{
+  color: rgb(255, 240, 37);
+}
+
+.apartado{
+    margin-top: 35px;
+    padding: 25px;
+    background-color: rgb(172, 168, 168);
+    border-radius: 10px;
+    border-left: 5px solid #0236a5;
+}
+
+.contenido-apartado h2{
+    color: black;
+}
+
+.metadatos{
+    display:flex;
+    gap: 10px;
+    margin-top: 15px;
+    font-size: 0.9;
+    color: #5107b3;
+}
+
+footer {
+  background-color: #121212; /* Fondo casi negro */
+  color: #ffffff;
+  padding: 60px 20px 20px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); 
+  max-width: 1200px;
+  margin: 0 auto; 
+}
+
+.footer-col h3 {
+  color: #f1c40f;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col a {
+  color: #bbb;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-col a:hover {
+  color: white;
+}
+
+.footer-line {
+  border: 0;
+  border-top: 1px solid #333;
+  margin: 40px 0 20px 0;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 13px;
+  color: #777;
+}
+
+@media (max-width: 768) {
+  .info-libro{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .portada{
+    width: 80%;
+    max-width: 300px;
+  }
+
+  .descripcion h1{
+    font-size: 1.8;
+  }
+  
+  nav-conteiner{
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links{
+    font-size: 15px;
+    justify-content: center;
+  }
+
+}
